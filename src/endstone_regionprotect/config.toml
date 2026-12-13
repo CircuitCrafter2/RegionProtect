@@ -1,0 +1,5 @@
+# Plugin language: "en" (English) or "fr" (French).
+language = "en"
+
+# Show a message when a player action is blocked by a region.
+show_denial_messages = true
